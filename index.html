@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Uma mensagem especial · Cenáculo</title>
+<meta name="description" content="Tem uma mensagem esperando por você. Abra com carinho.">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#102d29">
+<meta property="og:title" content="Uma mensagem especial · Cenáculo">
+<meta property="og:description" content="Tem uma mensagem esperando por você. Abra com carinho.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="sky" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<header><div class="brand"><span class="little-cross" aria-hidden="true">✦</span> CENÁCULO <span class="header-rule"></span> um encontro de fé</div><button id="sound-toggle" class="sound-toggle" type="button" aria-label="Silenciar sons" aria-pressed="true"><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4V5Zm4 3c3 2 3 6 0 8m3-11c5 4 5 10 0 14" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Som ligado</span></button></header>
+<main>
+<section id="intro" class="intro" aria-labelledby="intro-title">
+<p class="eyebrow">UMA PAUSA. UM CARINHO. UM CONVITE.</p>
+<h1 id="intro-title">Algumas mensagens<br>chegam ao <em>coração.</em></h1>
+<p class="lead">Essa pode ser para você.</p>
+<button class="envelope-button" id="open" aria-label="Abrir a mensagem especial">
+<span class="envelope" aria-hidden="true"><span class="paper-peek">feito com carinho</span><span class="flap"></span><span class="envelope-front"></span><span class="seal"><svg viewBox="0 0 24 32" width="22" height="28" aria-hidden="true"><path d="M12 3v26M4 12h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="envelope-note">uma mensagem especial</span></span>
+<span class="open-label">Toque para abrir</span>
+</button>
+<p class="quiet">Tem coisas que merecem ser descobertas com calma.</p>
+</section>
+<section id="reveal" class="reveal" aria-labelledby="message-title" hidden>
+<article class="letter">
+<div class="letter-top"><span>CENÁCULO</span><span class="cross" aria-hidden="true"><svg viewBox="0 0 24 32" width="22" height="28" aria-hidden="true"><path d="M12 3v26M4 12h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span>COM CARINHO</span></div>
+<p class="eyebrow">ESSA MENSAGEM TEM DESTINATÁRIO.</p>
+<h1 id="message-title" tabindex="-1">PH<span>,</span></h1>
+<h2>sua oração é <em>hoje.</em></h2>
+<div class="appointment"><span class="time">19<span class="colon">:</span>30</span><span class="time-caption">ÀS SETE E MEIA DA NOITE</span></div>
+<p class="message">Hoje, o convite é para você:<br>abrir o coração e viver esse momento<br class="wide-break"> com Deus.</p>
+<div class="signature"><span>Com carinho,</span><strong>Nicole</strong></div>
+<div class="letter-bottom" aria-hidden="true"><span></span>✦<span></span></div>
+</article>
+<p class="group-note">Viu a mensagem? <strong>Volta lá no grupo e reage 🤍</strong></p>
+<button id="again" class="again">Guardar a cartinha e ver de novo</button>
+</section>
+</main>
+<footer>Preparado com carinho. Para um momento especial.</footer>
+<noscript><p class="noscript">PH: sua oração é hoje às 19h30. Com carinho, Nicole. Volte ao grupo e reaja à mensagem 🤍</p></noscript>
+<audio id="letter-audio" preload="auto" src="carta.wav"></audio>
+<audio id="piano-audio" preload="none" loop src="piano.mp3"></audio>
+<script src="script.js"></script>
+</body>
+</html>

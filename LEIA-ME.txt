@@ -1,0 +1,15 @@
+CARTINHA DO PH — VERSÃO COM PIANO
+
+Extraia todos os arquivos na mesma pasta.
+Para visualizar, abra index.html no navegador e toque no envelope.
+Para hospedar, envie todos os arquivos desta pasta, mantendo index.html na raiz do site. Não precisa instalar dependências nem executar build.
+
+index.html: textos e estrutura
+style.css: visual e animações
+script.js: abertura da carta e controles de som
+icon.svg: ícone do site
+carta.wav: efeito do envelope
+piano.mp3: música instrumental
+
+A música começa ao abrir o envelope. O botão Som ligado/desligado controla os dois áudios.
+O texto diz “hoje às 19h30”; compartilhe no dia da oração.
